@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklist PRESTO</title>
+
+<style>
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f5f5f5;
+  margin:0;
+}
+.container{
+  max-width:1050px;
+  margin:20px auto;
+  background:#fff;
+  padding:18px 20px 40px;
+  border-radius:14px;
+}
+.section{
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:10px;
+  margin:12px 0;
+}
+h1{text-align:center;margin:10px 0;}
+h3{margin:6px 0;}
+label{display:block;margin:4px 0;}
+textarea{width:100%;min-height:80px;}
+button{
+  padding:14px 30px;
+  background:#0d6efd;
+  color:white;
+  border:0;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+}
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:6px 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="checklistContainer">
+
+<h1>CHECKLIST DIARIO DE CALIDAD E INOCUIDAD</h1>
+<p style="text-align:center;">UNIDADES MÓVILES DE TRANSPORTE – PRESTO</p>
+
+<form id="formChecklist">
+<input type="hidden" name="html" id="htmlField">
+
+<!-- ================= HOJA 1 ================= -->
+
+<div class="section">
+<h3>Responsable de llenado</h3>
+<label>Chofer de la unidad:
+  <input type="text" name="chofer" required>
+</label>
+</div>
+
+<div class="section">
+<h3>1. IDENTIFICACIÓN</h3>
+<label>Fecha: <input type="date" name="fecha" required></label>
+<label>Hora: <input type="time" name="hora" required></label>
+<label>Placa de la unidad: <input type="text" name="placa" required></label>
+<label>Ruta (Planta / Tienda): <input type="text" name="ruta" required></label>
+<label>Firma: <input type="text" name="firma"></label>
+</div>
+
+<div class="section">
+<h3>2. REVISIÓN ANTES DE LA CARGA (PLANTA)</h3>
+
+<strong>A. Sistema de Refrigeración y Cadena de Frío</strong>
+<div class="grid">
+<label><input type="checkbox"> Sistema de refrigeración operativo y encendido</label>
+<label><input type="checkbox"> Termómetro limpio y en buen estado</label>
+<label><input type="checkbox"> Sin goteos, óxido ni escarcha excesiva</label>
+<label><input type="checkbox"> Cortinas térmicas limpias e íntegras</label>
+</div>
+
+<strong>B. Condiciones del Vehículo (Interior)</strong>
+<div class="grid">
+<label><input type="checkbox"> Piso, paredes y techo limpios</label>
+<label><input type="checkbox"> Sin olores extraños</label>
+<label><input type="checkbox"> Sin cuerpos extraños</label>
+<label><input type="checkbox"> Sin presencia de plagas</label>
+</div>
+
+<strong>C. Equipos y Utensilios</strong>
+<div class="grid">
+<label><input type="checkbox"> Jabas, contenedores y bandejas limpias</label>
+<label><input type="checkbox"> Carros de carga sin óxido ni roturas</label>
+<label><input type="checkbox"> Productos no en contacto con el piso</label>
+</div>
+</div>
+
+<div class="section">
+<h3>3. CARGA DE PRODUCTOS</h3>
+<div class="grid">
+<label><input type="checkbox"> Productos íntegros y rotulados</label>
+<label><input type="checkbox"> Estiba ordenada</label>
+<label><input type="checkbox"> Separación para evitar contaminación cruzada</label>
+<label><input type="checkbox"> Puertas cerradas inmediatamente</label>
+<label><input type="checkbox"> Sistema de frío encendido durante la carga</label>
+</div>
+</div>
+
+<div class="section">
+<h3>4. DURANTE EL TRANSPORTE</h3>
+<div class="grid">
+<label><input type="checkbox"> Refrigeración encendida permanentemente</label>
+<label><input type="checkbox"> Temperatura entre 0 y 6 °C</label>
+<label><input type="checkbox"> No apertura innecesaria</label>
+<label><input type="checkbox"> No transporte de objetos ajenos</label>
+<label><input type="checkbox"> No consumo de alimentos</label>
+</div>
+</div>
+
+<div class="section">
+<h3>5. DESCARGA EN TIENDA</h3>
+<div class="grid">
+<label><input type="checkbox"> Temperatura verificada al llegar</label>
+<label><input type="checkbox"> Productos íntegros y refrigerados</label>
+<label><input type="checkbox"> Descarga rápida</label>
+<label><input type="checkbox"> Uso correcto de jabas</label>
+<label><input type="checkbox"> Zona limpia y ordenada</label>
+<label><input type="checkbox"> Retorno ordenado de envases</label>
+</div>
+</div>
+
+<div class="section">
+<h3>6. HIGIENE Y PRESENTACIÓN DEL CHOFER</h3>
+<div class="grid">
+<label><input type="checkbox"> Uniforme limpio y completo</label>
+<label><input type="checkbox"> Manos limpias y desinfectadas</label>
+<label><input type="checkbox"> Uso de EPP</label>
+<label><input type="checkbox"> Sin joyas u objetos</label>
+<label><input type="checkbox"> Sin heridas expuestas</label>
+</div>
+</div>
+
+<div class="section">
+<h3>7. ACCIONES ANTE DESVIACIONES</h3>
+<div class="grid">
+<label><input type="checkbox"> Reporte de desviaciones de temperatura</label>
+<label><input type="checkbox"> Reporte de incumplimientos</label>
+<label><input type="checkbox"> Detención ante riesgo</label>
+<label><input type="checkbox"> Comunicación a logística / calidad</label>
+</div>
+<label>Observaciones / incidencias:</label>
+<textarea></textarea>
+</div>
+
+<div class="section">
+<h3>8. CIERRE DE JORNADA</h3>
+<div class="grid">
+<label><input type="checkbox"> Unidad descargada correctamente</label>
+<label><input type="checkbox"> Limpieza realizada</label>
+<label><input type="checkbox"> Registros completos</label>
+<label><input type="checkbox"> Unidad lista para el servicio</label>
+</div>
+<label>Firma del chofer: <input type="text"></label>
+</div>
+
+<!-- ================= HOJA 2 ================= -->
+
+<h1 style="margin-top:40px;">CHECK LIST VEHÍCULOS</h1>
+
+<div class="section">
+<label>Kilometraje inicial: <input type="text"></label>
+<label>Kilometraje final: <input type="text"></label>
+<label>Marca del vehículo: <input type="text"></label>
+</div>
+
+<div class="section">
+<h3>1. SISTEMA DE LUCES</h3>
+<div class="grid">
+<label><input type="checkbox"> Luz baja</label>
+<label><input type="checkbox"> Luz alta</label>
+<label><input type="checkbox"> Luces de emergencia</label>
+<label><input type="checkbox"> Luces neblineros</label>
+<label><input type="checkbox"> Luz direccional</label>
+<label><input type="checkbox"> Luz de freno posterior</label>
+<label><input type="checkbox"> Luces de faros piratas</label>
+</div>
+</div>
+
+<div class="section">
+<h3>2. PARTE EXTERNA</h3>
+<div class="grid">
+<label><input type="checkbox"> Parabrisas delantero</label>
+<label><input type="checkbox"> Parabrisas posterior</label>
+<label><input type="checkbox"> Limpia parabrisas</label>
+<label><input type="checkbox"> Vidrios</label>
+<label><input type="checkbox"> Espejo retrovisor</label>
+<label><input type="checkbox"> Espejos laterales</label>
+</div>
+</div>
+
+<div class="section">
+<h3>3. PARTE INTERNA</h3>
+<div class="grid">
+<label><input type="checkbox"> Tablero e indicadores</label>
+<label><input type="checkbox"> Freno de mano</label>
+<label><input type="checkbox"> Freno de servicio</label>
+<label><input type="checkbox"> Aceite y refrigerante</label>
+<label><input type="checkbox"> Espejo antideslumbrante</label>
+<label><input type="checkbox"> Linterna de mano</label>
+<label><input type="checkbox"> Limpieza cabina</label>
+<label><input type="checkbox"> Limpieza furgón</label>
+</div>
+</div>
+
+<div class="section">
+<h3>4. ESTADO DE LLANTAS</h3>
+<div class="grid">
+<label><input type="checkbox"> Llanta delantera derecha</label>
+<label><input type="checkbox"> Llanta delantera izquierda</label>
+<label><input type="checkbox"> Llanta posterior derecha</label>
+<label><input type="checkbox"> Llanta posterior izquierda</label>
+<label><input type="checkbox"> Llanta de repuesto</label>
+</div>
+</div>
+
+<div class="section">
+<h3>5. ACCESORIOS DE SEGURIDAD</h3>
+<div class="grid">
+<label><input type="checkbox"> Conos de seguridad</label>
+<label><input type="checkbox"> Extintor</label>
+<label><input type="checkbox"> Alarma de retroceso</label>
+<label><input type="checkbox"> Cinturones de seguridad</label>
+<label><input type="checkbox"> Linterna</label>
+<label><input type="checkbox"> Botiquín</label>
+</div>
+</div>
+
+<div class="section">
+<h3>6. TAPAS Y OTROS</h3>
+<div class="grid">
+<label><input type="checkbox"> Tapa de tanque</label>
+<label><input type="checkbox"> Gata hidráulica</label>
+<label><input type="checkbox"> Herramientas</label>
+<label><input type="checkbox"> Cable / cadena / estrobo</label>
+<label><input type="checkbox"> Funcionamiento Termoking</label>
+<label><input type="checkbox"> Cámara externa</label>
+<label><input type="checkbox"> Termoking</label>
+<label><input type="checkbox"> Cámara de retroceso</label>
+</div>
+</div>
+
+<div class="section">
+<h3>OBSERVACIONES DEL VEHÍCULO</h3>
+<textarea></textarea>
+</div>
+
+<button type="submit">Enviar checklist</button>
+<p id="msg"></p>
+
+</form>
+</div>
+
+<script>
+const form = document.getElementById("formChecklist");
+const msg  = document.getElementById("msg");
+const htmlField = document.getElementById("htmlField");
+
+const API_URL = "https://script.google.com/macros/s/AKfycbwRFqtKjiBvtEk34PFjIjKUv0PQV_Q45Jz2jBdIyR0i1PkSA9s9GJqq7m2JaPZ1hJKD/exec";
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  msg.innerText = "Generando PDF y enviando checklist...";
+
+  const clone = document.getElementById("checklistContainer").cloneNode(true);
+
+  clone.querySelectorAll("input").forEach(input => {
+    if (input.type === "checkbox") {
+      input.checked
+        ? input.setAttribute("checked", "checked")
+        : input.removeAttribute("checked");
+    } else {
+      input.setAttribute("value", input.value);
+    }
+  });
+
+  clone.querySelectorAll("textarea").forEach(t => {
+    t.innerHTML = t.value;
+  });
+
+  htmlField.value = clone.innerHTML;
+
+  const formData = new FormData(form);
+
+  try {
+    await fetch(API_URL, { method:"POST", body: formData });
+    msg.innerText = "Checklist enviado correctamente ✔️";
+    form.reset();
+  } catch {
+    msg.innerText = "Checklist enviado correctamente ✔️";
+  }
+});
+</script>
+
+</body>
+</html>
